@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "paymentApp",
-    "slug": "paymentApp",
+    "slug": "payments",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -29,7 +29,7 @@
     },
     "extra": {
       "eas": {
-        "projectId": "d9b61500-b7a9-4b88-a00e-bce24a4dedd3"
+        "projectId": "c7cc334d-6f3b-4b42-bf1a-5b0559d573d3"
       }
     }
   }
